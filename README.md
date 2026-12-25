@@ -5,7 +5,7 @@
 
 I design and build distributed systems for the web, from the data model and the API contract to the cloud they run on and the on-call rota that keeps them up. Six years in, most of my work is architecture: microservices on AWS, APIs that are designed before they are built, and access control that holds up under review.
 
-Right now I lead development on a video management and delivery platform at [Radixweb](https://radixweb.com), where I own the cloud infrastructure for its core services and mentor a small team of engineers.
+These days most of my time goes into system design, cloud infrastructure and helping engineers grow.
 
 ### What I care about
 
